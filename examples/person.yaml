@@ -1,0 +1,7 @@
+id: 42
+name: Alice Example
+active: true
+scores:
+- 10
+- 20
+- 30
